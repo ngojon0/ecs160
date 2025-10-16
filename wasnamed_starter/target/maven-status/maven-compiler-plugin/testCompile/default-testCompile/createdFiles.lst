@@ -1,0 +1,10 @@
+hwvisitor/StudentTest.class
+hwvisitor/Test2SingletonChecker$TestCheckPrivateStaticVarForInstance.class
+hwvisitor/Test3StatePatternChecker.class
+hwvisitor/Test2SingletonChecker$TestCheckInstanceGetter.class
+hwvisitor/Test2SingletonChecker$TestCompleteIsSingelton.class
+hwvisitor/Test1MethodInvocationPrinter.class
+hwvisitor/Test2SingletonChecker$TestCheckConstructorCalledCorrectly.class
+hwvisitor/Test2ConstructorStatsVisitor.class
+hwvisitor/Test2SingletonChecker.class
+hwvisitor/Test2SingletonChecker$TestCheckPrivateConstructor.class

@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: javacson.TestCsonObjectSerializer
+-------------------------------------------------------------------------------
+Tests run: 11, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.009 s <<< FAILURE! - in javacson.TestCsonObjectSerializer
+shouldHandleMany  Time elapsed: 0.001 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <🍽LandVehicle🥣lengthM🧂float64🥣weightKg🧂float32🥣wheels🧂int32🍽Spaceship🥣fullyOperational🧂boolean🥣maxCrew🧂int32🥣name🧂string🥣powerLevel🧂int64🥣superluminal🧂boolean🔥🍲LandVehicle🌶️3.3🌶️1003.43🌶️4🍲Spaceship🌶️👍🌶️2🌶️X-Wing🌶️9001🌶️👍🍲LandVehicle🌶️2.2🌶️500.43🌶️2> but was: <🍽LandVehicle🥣lengthM🧂float64🥣weightKg🧂float32🥣wheels🧂int32🍽Spaceship🥣fullyOperational🧂boolean🥣maxCrew🧂int32🥣name🧂string🥣powerLevel🧂int64🥣superluminal🧂boolean🔥🍲LandVehicle🌶️3.3🌶️1003.43🌶️4🍲Spaceship🌶️👍🌶️2🌶️X-Wing🌶️9001🌶️👍>
+	at javacson.TestCsonObjectSerializer$FullEndToEnd.shouldHandleMany(TestCsonObjectSerializer.java:274)
+
+shouldHandleMultiple  Time elapsed: 0 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <🍽Person🥣age🧂int32🔥🍲Person🌶️42🍲Person🌶️90> but was: <🍽Person🥣age🧂int32🔥🍲Person🌶️42>
+	at javacson.TestCsonObjectSerializer$SingleField.shouldHandleMultiple(TestCsonObjectSerializer.java:45)
+

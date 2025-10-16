@@ -1,0 +1,12 @@
+-------------------------------------------------------------------------------
+Test set: hwvisitor.Test2SingletonChecker
+-------------------------------------------------------------------------------
+Tests run: 17, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.034 s <<< FAILURE! - in hwvisitor.Test2SingletonChecker
+shouldCheckConstructorType  Time elapsed: 0.007 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+	at hwvisitor.Test2SingletonChecker$TestCheckConstructorCalledCorrectly.shouldCheckConstructorType(Test2SingletonChecker.java:219)
+
+shouldNotCountIfNotInIf  Time elapsed: 0.001 s  <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <false> but was: <true>
+	at hwvisitor.Test2SingletonChecker$TestCheckConstructorCalledCorrectly.shouldNotCountIfNotInIf(Test2SingletonChecker.java:182)
+

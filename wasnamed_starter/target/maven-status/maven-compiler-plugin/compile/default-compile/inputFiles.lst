@@ -1,0 +1,13 @@
+/Users/jonathanngo/Desktop/ECS160/wasnamed_starter/src/main/java/hwvisitor/StatePatternChecker.java
+/Users/jonathanngo/Desktop/ECS160/wasnamed_starter/src/main/java/hwvisitor/visitors/VarForInstanceVisitor.java
+/Users/jonathanngo/Desktop/ECS160/wasnamed_starter/src/main/java/hwvisitor/visitors/InstanceGetterVisitor.java
+/Users/jonathanngo/Desktop/ECS160/wasnamed_starter/src/main/java/hwvisitor/NodeUtil.java
+/Users/jonathanngo/Desktop/ECS160/wasnamed_starter/src/main/java/hwvisitor/visitors/ConstructorCallChecker.java
+/Users/jonathanngo/Desktop/ECS160/wasnamed_starter/src/main/java/hwvisitor/visitors/StringLitteralPrinter.java
+/Users/jonathanngo/Desktop/ECS160/wasnamed_starter/src/main/java/hwvisitor/App.java
+/Users/jonathanngo/Desktop/ECS160/wasnamed_starter/src/main/java/hwvisitor/visitors/MethodCollector.java
+/Users/jonathanngo/Desktop/ECS160/wasnamed_starter/src/main/java/hwvisitor/visitors/ConstructorStatsVisitor.java
+/Users/jonathanngo/Desktop/ECS160/wasnamed_starter/src/main/java/hwvisitor/ParserUtil.java
+/Users/jonathanngo/Desktop/ECS160/wasnamed_starter/src/main/java/hwvisitor/SingletonChecker.java
+/Users/jonathanngo/Desktop/ECS160/wasnamed_starter/src/main/java/hwvisitor/visitors/MethodInvocationPrinter.java
+/Users/jonathanngo/Desktop/ECS160/wasnamed_starter/src/main/java/hwvisitor/MethodUtil.java
